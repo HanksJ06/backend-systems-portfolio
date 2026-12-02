@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+.pytest_cache/
+
+# C# / .NET
+bin/
+obj/
+*.user
+*.suo
+.vs/
+
+# Database & Logs (Generated artifacts)
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+*.log
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
